@@ -1,11 +1,4 @@
-// ---------------------------------------------------------------
-// DATABASE CONNECTION
-// 1. Create a free project at https://supabase.com
-// 2. Run database/schema.sql in the SQL Editor
-// 3. Project Settings > API: copy "Project URL" and the "anon public" key
-// Leave both empty to run in demo mode (data saved in this browser only).
-// ---------------------------------------------------------------
 window.APP_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: ""
+  SUPABASE_URL: "https://zngsxuscazzevadfcohv.supabase.co",
+  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpuZ3N4dXNjYXp6ZXZhZGZjb2h2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU5MzA3NTQsImV4cCI6MjExMTUwNjc1NH0.--6FHjYio1OB0ui4Zsb_W7Y0G9iHTR3_IjdZLkFrUYw"
 };

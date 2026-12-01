@@ -9,7 +9,7 @@ Stack: HTML, CSS, JavaScript + PostgreSQL (Supabase). No Python or server code.
 ```
 index.html          main page
 css/style.css       styling
-js/config.js        database URL + anon key (edit this)
+js/config.js        database URL + anon key 
 js/db.js            data layer (Supabase adapter + demo adapter)
 js/app.js           UI logic (CRUD, search, dashboard)
 database/schema.sql tables, constraints, indexes, view, sample data
